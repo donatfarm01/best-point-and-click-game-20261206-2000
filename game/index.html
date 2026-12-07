@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mira and the Midnight Bakery</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="scene" width="1280" height="720"></canvas>
+  <div id="tooltip" hidden></div>
+
+  <div id="title" class="overlay">
+    <p class="kicker">A tiny point-and-click adventure</p>
+    <h1>Mira and the<br>Midnight Bakery</h1>
+    <p class="tagline">Bake the Moonlight Loaf before dawn.<br>Click things to look closer. Combine what you carry.</p>
+    <p class="begin">Click to begin</p>
+  </div>
+
+  <div id="win" class="overlay" hidden>
+    <p class="kicker">The oven sings</p>
+    <h1 id="win-title">The Moonlight Loaf is ready!</h1>
+    <p id="win-text" class="tagline"></p>
+    <p id="win-steps" class="tagline"></p>
+    <button id="again" type="button">Bake again</button>
+  </div>
+
+  <div id="dialogue" hidden>
+    <span id="speaker"></span>
+    <span id="dtext"></span>
+  </div>
+
+  <div id="inventory">
+    <span class="inv-label">Satchel</span>
+    <div id="slots"></div>
+    <span class="inv-hint">Click a thing, then click where it belongs. Keys 1–4 pick items. M mutes.</span>
+  </div>
+
+  <button id="mute" type="button" aria-label="Mute sound">♪</button>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
